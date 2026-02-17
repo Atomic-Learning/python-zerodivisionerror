@@ -1,0 +1,18 @@
+{
+    "title": "Python: ZeroDivisionError",
+    "slug": "python-zerodivisionerror",
+    "description": "Understanding ZeroDivisionError in Python. Covers what causes this error when dividing by zero, how it affects regular division, floor division, and the modulo operator.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "python"
+    ],
+    "duration": 2,
+    "prerequisites": [
+        "python-exceptions",
+        "python-arithmetic-operators"
+    ],
+    "related": [
+    ]
+}
